@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-20",
+  "title": "HMO 文献日报 · 2026-12-20",
+  "html": "<h1>HMO 文献日报 · 2026-12-20</h1>\n<blockquote><strong>检索窗口</strong>：2026-12-17 至 2026-12-20（定时任务延迟，2026-12-21 上午补发）</blockquote>\n<blockquote><strong>数据来源</strong>：PubMed、Europe PMC、OpenAlex</blockquote>\n<blockquote><strong>本期新增</strong>：0 篇（研究论文 0 篇、综述 0 篇、勘误 0 篇）</blockquote>\n<blockquote><strong>开放获取</strong>：0 篇；<strong>已下载 PDF</strong>：0 篇；<strong>覆盖期刊</strong>：0 种</blockquote>\n<blockquote><strong>说明</strong>：本期未发现尚未报告的新 HMO 期刊文献；按规范仍生成日报并发送。</blockquote>\n<hr>\n<h2>一、今日速览</h2>\n<ol>\n<li><strong>本期新增为 0</strong>：PubMed、Europe PMC、OpenAlex 共检索到 4 条合并记录，其中 3 条判定为 HMO 相关，但均已在 2026-12-15 至 2026-12-19 的日报中报告，按去重规则不再重复。</li>\n<li><strong>本期无新文献可解读</strong>：因此重点解读、其他文献一览、未获取 PDF 列表均无新增条目。</li>\n<li><strong>维持前期观察</strong>：近期 HMO 领域值得继续关注的方向包括：HMO 配方中的“基质效应”、不同 HMO 结构的生物学功能差异、人群证据仍偏探索性，以及复杂支链 HMO 的合成与标准化。以上为对前期报告的延续，不是本期新证据。</li>\n</ol>\n<hr>\n<h2>二、重点文献解读</h2>\n<p>本期无新增 HMO 期刊文献，暂无重点解读。</p>\n<hr>\n<h2>三、其他新发表文献一览</h2>\n<p>本期无新增文献。</p>\n<hr>\n<h2>四、未获取 PDF 的文献与下载链接</h2>\n<p>本期无新增文献，不适用。</p>\n<hr>\n<h2>五、本期趋势观察</h2>\n<ul>\n<li><strong>无新增，趋势判断维持前期</strong>：2026-12-15 至 2026-12-19 的日报已覆盖 HMO 产业化（2′-FL/3-FL 高滴度、DSLNnT 安全性）、分析方法、人群队列与 Meta 分析、HMO 与食物过敏/口腔菌群/矿物质吸收等方向。</li>\n<li>建议继续关注：</li>\n</ul>\n<ol>\n<li>商业婴儿配方中 HMO 与矿物质、蛋白/脂质、益生元的整体基质相互作用；</li>\n<li>3-FL、2′-FL、3′-SL、LNnT 等结构特异性功能的动物/人体证据；</li>\n<li>中国母乳 HMO 参考范围与种族/民族差异的高质量研究；</li>\n<li>复杂支链 HMO 的合成、标准品和法规安全性数据。</li>\n</ol>\n<ul>\n<li>以上为研究方向的延续性观察，证据有限，不构成临床或投资建议。</li>\n</ul>\n<hr>\n<h2>六、检索说明与局限</h2>\n<ul>\n<li><strong>检索窗口</strong>：2026-12-17 至 2026-12-20。PubMed、Europe PMC、OpenAlex 分别命中 3、1、4 条；合并去重后 4 条，其中 HMO 相关 3 条，均已在前几期报告中出现，新增 0 篇。</li>\n<li><strong>筛选与去重</strong>：按 DOI/PMID/PMCID/标题归一化合并；排除预印本和非期刊来源；按 HMO 相关词与上下文过滤。已报告文献由 <code>state.json</code> 过滤，不重复纳入。</li>\n<li><strong>获取</strong>：本期无新增 OA/PDF 或需下载的文献。</li>\n<li><strong>局限</strong>：公开 API 索引存在延迟；本期 0 篇可能反映当日暂无新发表/新索引文献，也可能受数据库更新时间影响；不能据此推断研究热度下降。</li>\n</ul>\n<hr>\n<p>*本期报告由 HMO 文献日报系统生成；本期无新增 PDF/全文文本。*</p>",
+  "stats": {
+    "new_count": 0,
+    "oa_count": 0,
+    "pdf_downloaded": 0,
+    "erratum_count": 0,
+    "journal_count": 0,
+    "journals": [],
+    "types": {}
+  },
+  "generated_at": "2026-12-21T08:02:36+08:00",
+  "source": "PubMed、Europe PMC、OpenAlex"
+}
