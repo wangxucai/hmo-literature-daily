@@ -1,4 +1,4 @@
-# HMO 文献日报 · 公开静态站点
+# HMO · Neu5Ac · 牛乳铁蛋白 文献日报 · 公开静态站点
 
 本目录由 `HMO-literature/scripts/build_site.py` 自动生成，是纯静态网页，不依赖后端。
 

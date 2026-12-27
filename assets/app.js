@@ -36,7 +36,7 @@ async function loadReport(date) {
     const data = await res.json();
     reportEl.innerHTML = data.html;
     renderStats(data.stats);
-    document.title = `${date} · HMO 文献日报`;
+    document.title = `${date} · HMO · Neu5Ac · 牛乳铁蛋白 文献日报`;
     if (location.protocol !== 'file:') {
       const url = new URL(location.href);
       url.searchParams.set('date', date);
